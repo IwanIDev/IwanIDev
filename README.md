@@ -18,14 +18,14 @@ I do stuff in Java, C, C++, Python, amongst others.
 <!--START_SECTION:waka-->
 
 ```python
-From: 02 January 2021 - To: 29 November 2026
+From: 02 January 2021 - To: 05 December 2026
 
-Total Time: 230 hrs 48 mins
+Total Time: 237 hrs 43 mins
 
-Java                                             ███████▒░░░░░░░░░░░░░░░░░   29.50 %
-C++                                              ██████▒░░░░░░░░░░░░░░░░░░   25.51 %
-Python                                           ██▒░░░░░░░░░░░░░░░░░░░░░░   09.07 %
-Kotlin                                           █░░░░░░░░░░░░░░░░░░░░░░░░   04.08 %
+Java                                             ███████▓░░░░░░░░░░░░░░░░░   30.27 %
+C++                                              ██████▒░░░░░░░░░░░░░░░░░░   24.77 %
+Python                                           ██▒░░░░░░░░░░░░░░░░░░░░░░   08.82 %
+Kotlin                                           █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 %
 ```
 
 <!--END_SECTION:waka-->
